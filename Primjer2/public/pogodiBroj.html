@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Pogodite broj</title>
+</head>
+<body>
+
+    <h1>Pogodite broj</h1>
+
+    <p>Broj pokušaja: <span id="brojPokusaja"></span></p>
+
+    <h2 id="poruka"></h2>
+
+    <form action="#">
+        <input type="number" name="pokusaj"
+               id="pokusaj" min="1" max="100">
+
+        <input type="button" value="Pošalji" id="posalji">
+
+        <input type="button" value="Nova igra" id="novaIgra">
+    </form>
+
+    <script src="posaljiAjax.js"></script>
+
+</body>
+</html>

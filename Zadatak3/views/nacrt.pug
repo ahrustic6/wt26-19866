@@ -1,0 +1,39 @@
+doctype html
+html(lang="bs")
+    head
+        meta(charset="UTF-8")
+        title Nacrt aktivnosti
+        script(src="/script.js" defer)
+    body
+        h1 Prijedlog aktivnosti
+
+        p Sačuvajte prijedlog kao nacrt.
+
+        form#forma
+            label(for="naslov") Naslov:
+            br
+            input#naslov(type="text", required)
+            br
+            br
+
+            label(for="opis") Kratak opis:
+            br
+            textarea#opis(rows="4", cols="40", required)
+            br
+            br
+
+            label(for="kategorija") Kategorija:
+            br
+            select#kategorija
+                option(value="Sport") Sport
+                option(value="Edukacija") Edukacija
+                option(value="Zabava") Zabava
+
+            br
+            br
+
+            button#sacuvaj(type="submit") Sačuvaj
+            | 
+            button#obrisi(type="button") Obriši nacrt
+
+        h3#poruka
