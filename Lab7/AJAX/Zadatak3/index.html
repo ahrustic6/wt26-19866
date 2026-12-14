@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Pretraga kataloga</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Pretraga kataloga</h1>
+
+    <label for="naziv">Naziv proizvoda:</label>
+    <input type="text" id="naziv"
+           placeholder="Unesi dio naziva">
+
+    <br><br>
+
+    <label for="kategorija">Kategorija:</label>
+
+    <select id="kategorija">
+        <option value="Sve">Sve</option>
+        <option value="Racunari">Racunari</option>
+        <option value="Oprema">Oprema</option>
+        <option value="Telefoni">Telefoni</option>
+    </select>
+
+    <br><br>
+
+    <button id="pretrazi">Pretraži</button>
+
+    <h2>Rezultati:</h2>
+    <div id="rezultati">
+        Klikni na Pretraži za prikaz proizvoda.
+    </div>
+
+</body>
+</html>

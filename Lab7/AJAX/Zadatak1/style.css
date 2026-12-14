@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: #333;
+}
+
+nav {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    background-color: #ddd;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: black;
+    border: 1px solid gray;
+}
+
+nav a:hover {
+    background-color: #bbb;
+}
+
+#sadrzaj {
+    border: 1px solid gray;
+    padding: 20px;
+    min-height: 150px;
+}
