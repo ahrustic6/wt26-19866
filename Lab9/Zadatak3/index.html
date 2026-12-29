@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LV9 - Zadatak 3</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Provjera vremenskih oznaka</h1>
+        <p>Unesite vrijeme aktivnosti i tekst za pretragu.</p>
+
+        <section>
+            <h2>1. Provjera vremena početka</h2>
+
+            <label for="vrijeme">Vrijeme (HH:MM):</label>
+            <input
+                type="text"
+                id="vrijeme"
+                placeholder="Npr. 08:30"
+            >
+
+            <button id="provjeri" type="button">
+                Provjeri vrijeme
+            </button>
+
+            <p id="rezultatVremena"></p>
+        </section>
+
+        <section>
+            <h2>2. Pronalaženje vremena u tekstu</h2>
+
+            <label for="tekst">Unesite rečenicu:</label>
+            <textarea
+                id="tekst"
+                rows="4"
+                placeholder="Sastanak je u 09:30, pauza u 12:15..."
+            ></textarea>
+
+            <button id="pronadji" type="button">
+                Pronađi vremena
+            </button>
+
+            <h3>Pronađena vremena:</h3>
+            <ul id="rezultatPretrage"></ul>
+        </section>
+    </main>
+
+</body>
+</html>
