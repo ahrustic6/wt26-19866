@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javni pregled prijava - Sequelize</title>
+    <script src="/script.js" defer></script>
+</head>
+<body>
+
+    <h1>Javni pregled prijava</h1>
+
+    <p>Prikazuju se samo javni podaci.</p>
+
+    <h2>Lista prijava</h2>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Naziv prijave</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaPrijava"></tbody>
+    </table>
+
+    <p id="poruka"></p>
+
+    <hr>
+
+    <h2>Pretraga prijave po ID-u</h2>
+
+    <label for="idPrijave">ID prijave:</label>
+    <input type="number" id="idPrijave" min="1">
+
+    <button type="button" id="pronadji">
+        Pronađi prijavu
+    </button>
+
+    <p id="rezultat"></p>
+
+</body>
+</html>
