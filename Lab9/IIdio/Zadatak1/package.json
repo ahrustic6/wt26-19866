@@ -1,0 +1,14 @@
+{
+  "name": "lv9-drugi-dio-zadatak1",
+  "version": "1.0.0",
+  "description": "WT LV9 - MySQL zalihe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql": "^2.18.1"
+  }
+}
